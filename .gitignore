@@ -1,0 +1,40 @@
+
+# Maven build artifacts
+/target/
+/bin/
+*.class
+
+# Generated outputs
+/output/
+
+# Local input files
+/ontology/*
+!/ontology/.gitkeep
+
+/queries/*
+!/queries/.gitkeep
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Visual Studio Code
+.vscode/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*~
